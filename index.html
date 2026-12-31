@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#8d321f">
+<meta name="theme-color" content="#24100d">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Mars Randomizer">
@@ -16,11 +16,37 @@
 main{max-width:760px;margin:auto;padding:22px 16px 50px}.hero{text-align:center;padding:18px 8px 24px}.eyebrow{letter-spacing:.22em;color:#e8a27f;font-size:.72rem;font-weight:800}.hero h1{font-size:clamp(2rem,8vw,3.4rem);line-height:1.02;margin:9px 0 8px;letter-spacing:-.04em}.hero p{color:var(--muted);margin:0}.planet{width:76px;height:76px;border-radius:50%;margin:0 auto 14px;background:radial-gradient(circle at 32% 28%,#e9a17a 0 8%,#b94e32 33%,#682b23 68%,#321b19 100%);box-shadow:inset -12px -8px 18px #170d0d,0 0 34px #a7472b55;position:relative}.planet:after{content:"";position:absolute;inset:20px 8px 12px 18px;border-radius:50%;border:5px solid #7c3028;transform:rotate(-25deg);opacity:.55}
 .card{background:linear-gradient(145deg,#28211f,#1d1918);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 12px 28px #0003}.card h2{margin:0 0 12px;font-size:1.05rem;letter-spacing:.02em}.players{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mapchoices{display:grid;grid-template-columns:1fr 1fr;gap:9px}.mapchoice{display:flex;align-items:center;gap:9px;background:#171413;border:1px solid #49342c;border-radius:10px;padding:11px;color:var(--text);font-size:.9rem}.mapchoice input{width:18px;height:18px;accent-color:var(--accent);flex:0 0 auto}.maptools{display:flex;gap:9px;margin-top:10px}.maptools button{flex:1;background:#3a2b26;color:var(--text);border:1px solid #765044;border-radius:9px;padding:9px;font:inherit;font-size:.8rem}.player label{display:block;font-size:.75rem;color:var(--muted);margin:0 0 5px}.player input{width:100%;background:#151211;border:1px solid #5a4138;border-radius:10px;padding:12px;color:var(--text);font:inherit;outline:none}.player input:focus{border-color:var(--accent);box-shadow:0 0 0 2px #e4774d33}.sub{color:var(--muted);font-size:.85rem;margin:-5px 0 12px}.btn{width:100%;border:0;border-radius:14px;background:linear-gradient(135deg,#ef9565,#c84e31);color:#1b100d;font-weight:900;font-size:1.1rem;letter-spacing:.06em;padding:17px 14px;margin:8px 0;box-shadow:0 7px 18px #b94e3240;cursor:pointer}.btn:active{transform:scale(.99)}.btn.secondary{background:#3a2b26;color:var(--text);border:1px solid #765044;font-size:.92rem;padding:12px}.result{display:none}.result.show{display:block}.pill{display:inline-block;border:1px solid #795044;background:#38251f;color:#ffd0b7;padding:5px 10px;border-radius:99px;font-size:.74rem;font-weight:800;letter-spacing:.06em}.mapname{font-size:2rem;font-weight:900;margin:5px 0 2px}.starter{font-size:1.45rem;color:var(--gold);font-weight:850;margin-top:5px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:#171413;border:1px solid #49342c;border-radius:12px;padding:12px;min-height:65px}.tile strong{display:block;color:#f4c1a5}.tile small{color:var(--muted)}.list{display:grid;gap:8px}.item{display:flex;gap:10px;align-items:flex-start;background:#171413;border:1px solid #49342c;border-radius:10px;padding:10px 12px}.num{color:var(--gold);font-weight:900;min-width:20px}.item b{display:block}.item small{color:var(--muted)}.footer{color:#a98e83;font-size:.75rem;text-align:center;margin:22px 8px}.hidden{display:none!important}
 @media(min-width:600px){main{padding-top:34px}.card{padding:22px}.players{grid-template-columns:repeat(4,1fr)}}
+
+/* MISSION CONTROL VISUAL PASS */
+:root{--bg:#100d0c;--panel:#1b1715;--panel2:#251c18;--line:#56372b;--text:#fff3e9;--muted:#c5aaa0;--accent:#ff784d;--gold:#ffd27d;--cyan:#8fd3d0}
+body{background:radial-gradient(ellipse at 50% -10%,#71301e 0,#321b16 25%,#17110f 58%,#0b0909 100%);background-attachment:fixed;position:relative;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(#e88b5b18 1px,transparent 1px),linear-gradient(90deg,#e88b5b18 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 75%);z-index:0}
+main{position:relative;z-index:1;max-width:800px;padding-top:28px}
+.hero{padding:22px 8px 30px;position:relative}.hero:after{content:"MISSION CONTROL  //  TM-07";display:block;margin:20px auto 0;color:#d18d6d;font-size:.65rem;font-weight:800;letter-spacing:.2em;border-top:1px solid #a45b3a66;padding-top:12px;max-width:245px}
+.eyebrow{color:#ffad80;letter-spacing:.24em;text-shadow:0 0 16px #f46c3c66}
+.hero h1{font-size:clamp(2.35rem,10vw,4.2rem);letter-spacing:-.055em;text-shadow:0 5px 25px #0009;margin-top:12px}
+.hero p{max-width:330px;margin:10px auto 0;font-size:.92rem}
+.planet{width:104px;height:104px;background:radial-gradient(circle at 29% 25%,#ffd0a0 0 5%,#e8784c 18%,#b84a2d 43%,#6d2c22 72%,#291512 100%);box-shadow:inset -17px -12px 24px #160b0b,0 0 0 8px #e8753b0c,0 0 48px #e45e354d;overflow:hidden}
+.planet:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(165deg,transparent 0 11px,#4d201b55 12px 16px,transparent 17px 25px);border-radius:50%;transform:rotate(-20deg)}
+.planet:after{inset:27px 12px 18px 24px;border-width:7px;border-color:#6e2a2380;box-shadow:0 0 12px #e7a07844}
+.card{background:linear-gradient(145deg,#29201ceF,#171311f2);border:1px solid #684432;border-radius:20px;padding:19px;box-shadow:0 16px 40px #0006,inset 0 1px #ffffff0a;backdrop-filter:blur(8px);position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:linear-gradient(#ff9b65,#7a3525);opacity:.9}
+.card h2{font-size:.98rem;letter-spacing:.13em;color:#ffd0b2;margin-bottom:14px}
+.sub{line-height:1.5}.player input,.mapchoice,#playerCount{background:#100e0d!important;border-color:#654333!important}.mapchoice{transition:border-color .18s,background .18s}.mapchoice:has(input:checked){border-color:#e47a4e;background:linear-gradient(110deg,#45261d,#211714);box-shadow:inset 0 0 18px #ed754d12}.mapchoice input{accent-color:#ff8758}
+.maptools button{background:#2c201b;border-color:#754b37}.btn{background:linear-gradient(120deg,#ffb078,#f36b43 58%,#bd402a);color:#24100b;text-shadow:0 1px #ffd9b4;box-shadow:0 8px 24px #e65b3545,inset 0 1px #ffffff66;letter-spacing:.1em}
+.btn.secondary{background:linear-gradient(135deg,#34251f,#211916);border-color:#76503d;color:#f9d4bd;text-shadow:none;box-shadow:0 6px 16px #0003}
+.result.show{animation:rise .45s ease-out}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.result .card:first-child{background:radial-gradient(ellipse at 90% 0,#71301d99,transparent 55%),linear-gradient(145deg,#30201a,#171210);border-color:#9a5739}
+.pill{background:#4b281e;border-color:#a45d3c;color:#ffd5b8;letter-spacing:.13em}.mapname{font-size:clamp(2rem,8vw,3rem);line-height:1.05;color:#fff0e4;text-shadow:0 3px 18px #f16b3c33}.starter{color:var(--gold);text-shadow:0 0 20px #e8a84a44}
+.tile{background:linear-gradient(145deg,#241b17,#15110f);border-color:#62402f}.tile strong{color:#ffc39f}.item{background:#171210;border-color:#52382b}.num{color:#ffb36e}.footer{letter-spacing:.04em}
+@media(max-width:420px){main{padding-left:12px;padding-right:12px}.card{padding:16px;margin:12px 0}.mapchoice{font-size:.83rem;padding:10px 8px}.hero{padding-top:14px}}
+@media(prefers-reduced-motion:reduce){.result.show{animation:none}.mapchoice,.btn{transition:none}}
+
 </style>
 </head>
 <body>
 <main>
-<header class="hero"><div class="planet"></div><div class="eyebrow">GAME NIGHT SETUP GENERATOR</div><h1>TERRAFORMING<br>MARS</h1><p>Your table. Your red planet. A fresh setup every time.</p></header>
+<header class="hero"><div class="planet"></div><div class="eyebrow">PLANETARY OPERATIONS  /  SETUP SYSTEM</div><h1>TERRAFORMING<br>MARS</h1><p>Initialize the mission. Configure your crew. Prepare the surface.</p></header>
 <section class="card">
 <h2>01 / PLAYERS</h2><p class="sub">Choose the player count and enter their names. Names stay saved on this device.</p>
 <label for="playerCount" style="display:block;color:var(--muted);font-size:.8rem;margin:0 0 6px">NUMBER OF PLAYERS</label><select id="playerCount" style="width:100%;background:#151211;border:1px solid #5a4138;border-radius:10px;padding:12px;color:var(--text);font:inherit;margin-bottom:14px"><option value="2">2 players</option><option value="3">3 players</option><option value="4" selected>4 players</option><option value="5">5 players</option></select>
@@ -54,7 +80,7 @@ main{max-width:760px;margin:auto;padding:22px 16px 50px}.hero{text-align:center;
 <button class="btn secondary" id="rerollStarter">REROLL STARTING PLAYER ONLY</button>
 <button class="btn secondary" id="newGame">GENERATE A COMPLETELY NEW SETUP</button>
 </section>
-<p class="footer">Designed for your Terraforming Mars table · Runs locally in your browser</p>
+<p class="footer">Designed for your Terraforming Mars table · LOCAL SYSTEMS ONLINE  ·  READY FOR DEPLOYMENT</p>
 </main>
 <script>
 const mapNames = ["Tharsis","Hellas","Elysium","Utopia Planitia","Terra Cimmeria","Vastitas Borealis","Amazonis Planitia"];
