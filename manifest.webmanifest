@@ -1,25 +1,13 @@
 {
   "name": "Terraforming Mars Randomizer",
-  "short_name": "Mars Randomizer",
-  "description": "Randomize your Terraforming Mars game setup.",
+  "short_name": "Mars Setup",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#151313",
-  "theme_color": "#8d321f",
+  "background_color": "#07131b",
+  "theme_color": "#07131b",
   "icons": [
-    {
-      "src": "icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"}
   ]
 }
