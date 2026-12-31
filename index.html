@@ -14,7 +14,7 @@
 :root{color-scheme:dark;--bg:#151313;--panel:#211d1b;--panel2:#2b2421;--line:#49352e;--text:#f7eee8;--muted:#c2aaa0;--accent:#e4774d;--gold:#e6b86b}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#40241d 0,#1c1715 42%,#111 100%);color:var(--text);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh}
 main{max-width:760px;margin:auto;padding:22px 16px 50px}.hero{text-align:center;padding:18px 8px 24px}.eyebrow{letter-spacing:.22em;color:#e8a27f;font-size:.72rem;font-weight:800}.hero h1{font-size:clamp(2rem,8vw,3.4rem);line-height:1.02;margin:9px 0 8px;letter-spacing:-.04em}.hero p{color:var(--muted);margin:0}.planet{width:76px;height:76px;border-radius:50%;margin:0 auto 14px;background:radial-gradient(circle at 32% 28%,#e9a17a 0 8%,#b94e32 33%,#682b23 68%,#321b19 100%);box-shadow:inset -12px -8px 18px #170d0d,0 0 34px #a7472b55;position:relative}.planet:after{content:"";position:absolute;inset:20px 8px 12px 18px;border-radius:50%;border:5px solid #7c3028;transform:rotate(-25deg);opacity:.55}
-.card{background:linear-gradient(145deg,#28211f,#1d1918);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 12px 28px #0003}.card h2{margin:0 0 12px;font-size:1.05rem;letter-spacing:.02em}.players{display:grid;grid-template-columns:1fr 1fr;gap:10px}.player label{display:block;font-size:.75rem;color:var(--muted);margin:0 0 5px}.player input{width:100%;background:#151211;border:1px solid #5a4138;border-radius:10px;padding:12px;color:var(--text);font:inherit;outline:none}.player input:focus{border-color:var(--accent);box-shadow:0 0 0 2px #e4774d33}.sub{color:var(--muted);font-size:.85rem;margin:-5px 0 12px}.btn{width:100%;border:0;border-radius:14px;background:linear-gradient(135deg,#ef9565,#c84e31);color:#1b100d;font-weight:900;font-size:1.1rem;letter-spacing:.06em;padding:17px 14px;margin:8px 0;box-shadow:0 7px 18px #b94e3240;cursor:pointer}.btn:active{transform:scale(.99)}.btn.secondary{background:#3a2b26;color:var(--text);border:1px solid #765044;font-size:.92rem;padding:12px}.result{display:none}.result.show{display:block}.pill{display:inline-block;border:1px solid #795044;background:#38251f;color:#ffd0b7;padding:5px 10px;border-radius:99px;font-size:.74rem;font-weight:800;letter-spacing:.06em}.mapname{font-size:2rem;font-weight:900;margin:5px 0 2px}.starter{font-size:1.45rem;color:var(--gold);font-weight:850;margin-top:5px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:#171413;border:1px solid #49342c;border-radius:12px;padding:12px;min-height:65px}.tile strong{display:block;color:#f4c1a5}.tile small{color:var(--muted)}.list{display:grid;gap:8px}.item{display:flex;gap:10px;align-items:flex-start;background:#171413;border:1px solid #49342c;border-radius:10px;padding:10px 12px}.num{color:var(--gold);font-weight:900;min-width:20px}.item b{display:block}.item small{color:var(--muted)}.footer{color:#a98e83;font-size:.75rem;text-align:center;margin:22px 8px}.hidden{display:none!important}
+.card{background:linear-gradient(145deg,#28211f,#1d1918);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 12px 28px #0003}.card h2{margin:0 0 12px;font-size:1.05rem;letter-spacing:.02em}.players{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mapchoices{display:grid;grid-template-columns:1fr 1fr;gap:9px}.mapchoice{display:flex;align-items:center;gap:9px;background:#171413;border:1px solid #49342c;border-radius:10px;padding:11px;color:var(--text);font-size:.9rem}.mapchoice input{width:18px;height:18px;accent-color:var(--accent);flex:0 0 auto}.maptools{display:flex;gap:9px;margin-top:10px}.maptools button{flex:1;background:#3a2b26;color:var(--text);border:1px solid #765044;border-radius:9px;padding:9px;font:inherit;font-size:.8rem}.player label{display:block;font-size:.75rem;color:var(--muted);margin:0 0 5px}.player input{width:100%;background:#151211;border:1px solid #5a4138;border-radius:10px;padding:12px;color:var(--text);font:inherit;outline:none}.player input:focus{border-color:var(--accent);box-shadow:0 0 0 2px #e4774d33}.sub{color:var(--muted);font-size:.85rem;margin:-5px 0 12px}.btn{width:100%;border:0;border-radius:14px;background:linear-gradient(135deg,#ef9565,#c84e31);color:#1b100d;font-weight:900;font-size:1.1rem;letter-spacing:.06em;padding:17px 14px;margin:8px 0;box-shadow:0 7px 18px #b94e3240;cursor:pointer}.btn:active{transform:scale(.99)}.btn.secondary{background:#3a2b26;color:var(--text);border:1px solid #765044;font-size:.92rem;padding:12px}.result{display:none}.result.show{display:block}.pill{display:inline-block;border:1px solid #795044;background:#38251f;color:#ffd0b7;padding:5px 10px;border-radius:99px;font-size:.74rem;font-weight:800;letter-spacing:.06em}.mapname{font-size:2rem;font-weight:900;margin:5px 0 2px}.starter{font-size:1.45rem;color:var(--gold);font-weight:850;margin-top:5px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:#171413;border:1px solid #49342c;border-radius:12px;padding:12px;min-height:65px}.tile strong{display:block;color:#f4c1a5}.tile small{color:var(--muted)}.list{display:grid;gap:8px}.item{display:flex;gap:10px;align-items:flex-start;background:#171413;border:1px solid #49342c;border-radius:10px;padding:10px 12px}.num{color:var(--gold);font-weight:900;min-width:20px}.item b{display:block}.item small{color:var(--muted)}.footer{color:#a98e83;font-size:.75rem;text-align:center;margin:22px 8px}.hidden{display:none!important}
 @media(min-width:600px){main{padding-top:34px}.card{padding:22px}.players{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head>
@@ -30,6 +30,19 @@ main{max-width:760px;margin:auto;padding:22px 16px 50px}.hero{text-align:center;
 <div class="player"><label for="p2">PLAYER 3</label><input id="p2" maxlength="24" placeholder="Player 3"></div>
 <div class="player"><label for="p3">PLAYER 4</label><input id="p3" maxlength="24" placeholder="Player 4"></div>
 </div></section>
+<section class="card">
+<h2>02 / MAP SELECTION</h2><p class="sub">Choose which boards can be selected. The randomizer will only use checked maps. Your choices stay saved on this device.</p>
+<div class="mapchoices" id="mapChoices">
+<label class="mapchoice"><input type="checkbox" value="Tharsis" checked>Tharsis</label>
+<label class="mapchoice"><input type="checkbox" value="Hellas" checked>Hellas</label>
+<label class="mapchoice"><input type="checkbox" value="Elysium" checked>Elysium</label>
+<label class="mapchoice"><input type="checkbox" value="Utopia Planitia" checked>Utopia Planitia</label>
+<label class="mapchoice"><input type="checkbox" value="Terra Cimmeria" checked>Terra Cimmeria</label>
+<label class="mapchoice"><input type="checkbox" value="Vastitas Borealis" checked>Vastitas Borealis</label>
+<label class="mapchoice"><input type="checkbox" value="Amazonis Planitia" checked>Amazonis Planitia</label>
+</div>
+<div class="maptools"><button type="button" id="selectAll">Select all</button><button type="button" id="selectNone">Clear all</button></div>
+</section>
 <button class="btn" id="generate">GENERATE GAME SETUP</button>
 <section class="result" id="result">
 <div class="card">
@@ -44,56 +57,7 @@ main{max-width:760px;margin:auto;padding:22px 16px 50px}.hero{text-align:center;
 <p class="footer">Designed for your Terraforming Mars table · Runs locally in your browser</p>
 </main>
 <script>
-const maps = {
- "Tharsis": {
-  milestones:[
-   ["Terraformer","Raise your Terraform Rating to 35."],
-   ["Mayor","Have 3 city tiles in play."],
-   ["Gardener","Have 3 greenery tiles in play."],
-   ["Builder","Have 8 building tags in play."],
-   ["Planner","Have 16 cards in hand."]
-  ],
-  awards:[
-   ["Landlord","Own the most land (tiles) in play."],
-   ["Banker","Have the highest M€ production."],
-   ["Scientist","Have the most science tags in play."],
-   ["Thermalist","Have the most heat resources."],
-   ["Miner","Have the most steel and titanium resources."]
-  ]
- },
- "Hellas": {
-  milestones:[
-   ["Diversifier","Have 8 different tags in play."],
-   ["Tactician","Have 5 cards with requirements in play."],
-   ["Polar Explorer","Have 3 tiles on the two bottom rows."],
-   ["Energizer","Have 6 energy production."],
-   ["Rim Settler","Have 3 Jovian tags."]
-  ],
-  awards:[
-   ["Cultivator","Have the most greenery tiles."],
-   ["Magnate","Have the most automated (green) cards in play."],
-   ["Space Baron","Have the most space tags (events do not count)."],
-   ["Excentric","Have the most resources on cards."],
-   ["Contractor","Have the most building tags (events do not count)."]
-  ]
- },
- "Elysium": {
-  milestones:[
-   ["Generalist","Increase all 6 productions by at least 1 step."],
-   ["Specialist","Have at least 10 in production of any resource."],
-   ["Ecologist","Have 4 bio tags (plant, microbe and animal)."],
-   ["Tycoon","Have 15 project cards in play (blue and green)."],
-   ["Legend","Have played 5 events."]
-  ],
-  awards:[
-   ["Celebrity","Have the most cards in play (not events) costing at least 20 M€."],
-   ["Industrialist","Have the most steel and energy resources."],
-   ["Desert Settler","Have the most tiles south of the equator."],
-   ["Estate Dealer","Have the most tiles adjacent to ocean tiles."],
-   ["Benefactor","Have the highest Terraform Rating (count this award first)."]
-  ]
- }
-};
+const mapNames = ["Tharsis","Hellas","Elysium","Utopia Planitia","Terra Cimmeria","Vastitas Borealis","Amazonis Planitia"];
 const colonies=["Callisto","Ceres","Enceladus","Europa","Ganymede","Io","Luna","Miranda","Pluto","Titan","Triton"];
 let currentMap=null, currentColonies=[];
 function shuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
@@ -107,14 +71,20 @@ function chooseStarter(){const ns=names(),idx=Math.floor(Math.random()*ns.length
 function colonyCount(){const n=playerCount();return n===2?5:n+2}
 function rerollColonies(){currentColonies=shuffle(colonies).slice(0,colonyCount());renderColonies();}
 function updatePlayerFields(){const count=playerCount();[0,1,2,3].forEach(i=>{document.getElementById("p"+i).parentElement.classList.toggle("hidden",i>=count)});}
-function generate(){saveNames();currentMap=shuffle(Object.keys(maps))[0];document.getElementById("map").textContent=currentMap;rerollColonies();chooseStarter();document.getElementById("result").classList.add("show");document.getElementById("result").scrollIntoView({behavior:"smooth",block:"start"});}
+function selectedMaps(){return Array.from(document.querySelectorAll('#mapChoices input:checked')).map(x=>x.value)}
+function saveMaps(){try{localStorage.setItem('tm-randomizer-maps',JSON.stringify(selectedMaps()))}catch(e){}}
+function restoreMaps(){try{const saved=JSON.parse(localStorage.getItem('tm-randomizer-maps'));if(Array.isArray(saved)){document.querySelectorAll('#mapChoices input').forEach(x=>x.checked=saved.includes(x.value));}}catch(e){}}
+function generate(){saveNames();const available=selectedMaps();if(!available.length){alert('Please select at least one map.');return;}saveMaps();currentMap=shuffle(available)[0];document.getElementById("map").textContent=currentMap;rerollColonies();chooseStarter();document.getElementById("result").classList.add("show");document.getElementById("result").scrollIntoView({behavior:"smooth",block:"start"});}
 document.getElementById("generate").addEventListener("click",generate);
+document.getElementById("selectAll").addEventListener("click",()=>{document.querySelectorAll('#mapChoices input').forEach(x=>x.checked=true);saveMaps();});
+document.getElementById("selectNone").addEventListener("click",()=>{document.querySelectorAll('#mapChoices input').forEach(x=>x.checked=false);saveMaps();});
+document.querySelectorAll('#mapChoices input').forEach(x=>x.addEventListener('change',saveMaps));
 document.getElementById("newGame").addEventListener("click",generate);
 document.getElementById("rerollColonies").addEventListener("click",rerollColonies);
 document.getElementById("rerollStarter").addEventListener("click",chooseStarter);
 [0,1,2,3].forEach(i=>document.getElementById("p"+i).addEventListener("change",saveNames));
 document.getElementById("playerCount").addEventListener("change",()=>{updatePlayerFields();if(document.getElementById("result").classList.contains("show"))generate();});
-restoreNames();updatePlayerFields();
+restoreNames();restoreMaps();updatePlayerFields();
 </script>
 <script>
 if ("serviceWorker" in navigator) {
