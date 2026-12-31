@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#8d321f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mars Randomizer">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<title>Mars Setup — Terraforming Mars Randomizer</title>
+<style>
+:root{color-scheme:dark;--bg:#151313;--panel:#211d1b;--panel2:#2b2421;--line:#49352e;--text:#f7eee8;--muted:#c2aaa0;--accent:#e4774d;--gold:#e6b86b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#40241d 0,#1c1715 42%,#111 100%);color:var(--text);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh}
+main{max-width:760px;margin:auto;padding:22px 16px 50px}.hero{text-align:center;padding:18px 8px 24px}.eyebrow{letter-spacing:.22em;color:#e8a27f;font-size:.72rem;font-weight:800}.hero h1{font-size:clamp(2rem,8vw,3.4rem);line-height:1.02;margin:9px 0 8px;letter-spacing:-.04em}.hero p{color:var(--muted);margin:0}.planet{width:76px;height:76px;border-radius:50%;margin:0 auto 14px;background:radial-gradient(circle at 32% 28%,#e9a17a 0 8%,#b94e32 33%,#682b23 68%,#321b19 100%);box-shadow:inset -12px -8px 18px #170d0d,0 0 34px #a7472b55;position:relative}.planet:after{content:"";position:absolute;inset:20px 8px 12px 18px;border-radius:50%;border:5px solid #7c3028;transform:rotate(-25deg);opacity:.55}
+.card{background:linear-gradient(145deg,#28211f,#1d1918);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 12px 28px #0003}.card h2{margin:0 0 12px;font-size:1.05rem;letter-spacing:.02em}.players{display:grid;grid-template-columns:1fr 1fr;gap:10px}.player label{display:block;font-size:.75rem;color:var(--muted);margin:0 0 5px}.player input{width:100%;background:#151211;border:1px solid #5a4138;border-radius:10px;padding:12px;color:var(--text);font:inherit;outline:none}.player input:focus{border-color:var(--accent);box-shadow:0 0 0 2px #e4774d33}.sub{color:var(--muted);font-size:.85rem;margin:-5px 0 12px}.btn{width:100%;border:0;border-radius:14px;background:linear-gradient(135deg,#ef9565,#c84e31);color:#1b100d;font-weight:900;font-size:1.1rem;letter-spacing:.06em;padding:17px 14px;margin:8px 0;box-shadow:0 7px 18px #b94e3240;cursor:pointer}.btn:active{transform:scale(.99)}.btn.secondary{background:#3a2b26;color:var(--text);border:1px solid #765044;font-size:.92rem;padding:12px}.result{display:none}.result.show{display:block}.pill{display:inline-block;border:1px solid #795044;background:#38251f;color:#ffd0b7;padding:5px 10px;border-radius:99px;font-size:.74rem;font-weight:800;letter-spacing:.06em}.mapname{font-size:2rem;font-weight:900;margin:5px 0 2px}.starter{font-size:1.45rem;color:var(--gold);font-weight:850;margin-top:5px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:#171413;border:1px solid #49342c;border-radius:12px;padding:12px;min-height:65px}.tile strong{display:block;color:#f4c1a5}.tile small{color:var(--muted)}.list{display:grid;gap:8px}.item{display:flex;gap:10px;align-items:flex-start;background:#171413;border:1px solid #49342c;border-radius:10px;padding:10px 12px}.num{color:var(--gold);font-weight:900;min-width:20px}.item b{display:block}.item small{color:var(--muted)}.footer{color:#a98e83;font-size:.75rem;text-align:center;margin:22px 8px}.hidden{display:none!important}
+@media(min-width:600px){main{padding-top:34px}.card{padding:22px}.players{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<header class="hero"><div class="planet"></div><div class="eyebrow">GAME NIGHT SETUP GENERATOR</div><h1>TERRAFORMING<br>MARS</h1><p>Your table. Your red planet. A fresh setup every time.</p></header>
+<section class="card">
+<h2>01 / PLAYERS</h2><p class="sub">Choose the player count and enter their names. Names stay saved on this device.</p>
+<label for="playerCount" style="display:block;color:var(--muted);font-size:.8rem;margin:0 0 6px">NUMBER OF PLAYERS</label><select id="playerCount" style="width:100%;background:#151211;border:1px solid #5a4138;border-radius:10px;padding:12px;color:var(--text);font:inherit;margin-bottom:14px"><option value="2">2 players</option><option value="3">3 players</option><option value="4" selected>4 players</option><option value="5">5 players</option></select>
+<div class="players" id="players">
+<div class="player"><label for="p0">PLAYER 1</label><input id="p0" maxlength="24" placeholder="Player 1"></div>
+<div class="player"><label for="p1">PLAYER 2</label><input id="p1" maxlength="24" placeholder="Player 2"></div>
+<div class="player"><label for="p2">PLAYER 3</label><input id="p2" maxlength="24" placeholder="Player 3"></div>
+<div class="player"><label for="p3">PLAYER 4</label><input id="p3" maxlength="24" placeholder="Player 4"></div>
+</div></section>
+<button class="btn" id="generate">GENERATE GAME SETUP</button>
+<section class="result" id="result">
+<div class="card">
+<span class="pill">YOUR NEW GAME</span><div class="mapname" id="map">—</div><div class="sub">Mars game board</div>
+<div style="border-top:1px solid var(--line);margin:15px 0;padding-top:13px"><div class="eyebrow">RANDOM STARTING PLAYER</div><div class="starter" id="starter">—</div><div class="sub" id="order"></div></div>
+</div>
+<div class="card"><h2>04 / COLONIES</h2><p class="sub">Random Colony tile count based on player count: players + 2, except 2-player games use 5.</p><div class="grid2" id="colonies"></div></div>
+<button class="btn secondary" id="rerollColonies">REROLL COLONIES ONLY</button>
+<button class="btn secondary" id="rerollStarter">REROLL STARTING PLAYER ONLY</button>
+<button class="btn secondary" id="newGame">GENERATE A COMPLETELY NEW SETUP</button>
+</section>
+<p class="footer">Designed for your Terraforming Mars table · Runs locally in your browser</p>
+</main>
+<script>
+const maps = {
+ "Tharsis": {
+  milestones:[
+   ["Terraformer","Raise your Terraform Rating to 35."],
+   ["Mayor","Have 3 city tiles in play."],
+   ["Gardener","Have 3 greenery tiles in play."],
+   ["Builder","Have 8 building tags in play."],
+   ["Planner","Have 16 cards in hand."]
+  ],
+  awards:[
+   ["Landlord","Own the most land (tiles) in play."],
+   ["Banker","Have the highest M€ production."],
+   ["Scientist","Have the most science tags in play."],
+   ["Thermalist","Have the most heat resources."],
+   ["Miner","Have the most steel and titanium resources."]
+  ]
+ },
+ "Hellas": {
+  milestones:[
+   ["Diversifier","Have 8 different tags in play."],
+   ["Tactician","Have 5 cards with requirements in play."],
+   ["Polar Explorer","Have 3 tiles on the two bottom rows."],
+   ["Energizer","Have 6 energy production."],
+   ["Rim Settler","Have 3 Jovian tags."]
+  ],
+  awards:[
+   ["Cultivator","Have the most greenery tiles."],
+   ["Magnate","Have the most automated (green) cards in play."],
+   ["Space Baron","Have the most space tags (events do not count)."],
+   ["Excentric","Have the most resources on cards."],
+   ["Contractor","Have the most building tags (events do not count)."]
+  ]
+ },
+ "Elysium": {
+  milestones:[
+   ["Generalist","Increase all 6 productions by at least 1 step."],
+   ["Specialist","Have at least 10 in production of any resource."],
+   ["Ecologist","Have 4 bio tags (plant, microbe and animal)."],
+   ["Tycoon","Have 15 project cards in play (blue and green)."],
+   ["Legend","Have played 5 events."]
+  ],
+  awards:[
+   ["Celebrity","Have the most cards in play (not events) costing at least 20 M€."],
+   ["Industrialist","Have the most steel and energy resources."],
+   ["Desert Settler","Have the most tiles south of the equator."],
+   ["Estate Dealer","Have the most tiles adjacent to ocean tiles."],
+   ["Benefactor","Have the highest Terraform Rating (count this award first)."]
+  ]
+ }
+};
+const colonies=["Callisto","Ceres","Enceladus","Europa","Ganymede","Io","Luna","Miranda","Pluto","Titan","Triton"];
+let currentMap=null, currentColonies=[];
+function shuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
+function playerCount(){return Number(document.getElementById("playerCount").value)}
+function names(){return Array.from({length:playerCount()},(_,i)=>document.getElementById("p"+i).value.trim()||"Player "+(i+1));}
+function saveNames(){[0,1,2,3].forEach(i=>{try{localStorage.setItem("tm-randomizer-p"+i,document.getElementById("p"+i).value)}catch(e){}})}
+function restoreNames(){[0,1,2,3].forEach(i=>{try{document.getElementById("p"+i).value=localStorage.getItem("tm-randomizer-p"+i)||""}catch(e){}})}
+function renderList(id,items,venusExtra){const all=venusExtra?[...items,...venusExtra]:items;document.getElementById(id).innerHTML=all.map((x,i)=>`<div class="item"><span class="num">${i+1}.</span><div><b>${x[0]}</b><small>${x[1]}</small></div></div>`).join("");}
+function renderColonies(){document.getElementById("colonies").innerHTML=currentColonies.map((x,i)=>`<div class="tile"><small>COLONY ${i+1}</small><strong>${x}</strong></div>`).join("");}
+function chooseStarter(){const ns=names(),idx=Math.floor(Math.random()*ns.length);document.getElementById("starter").textContent=ns[idx];document.getElementById("order").textContent="Player order: "+ns.map((_,n)=>ns[(idx+n)%ns.length]).join("  →  ");}
+function colonyCount(){const n=playerCount();return n===2?5:n+2}
+function rerollColonies(){currentColonies=shuffle(colonies).slice(0,colonyCount());renderColonies();}
+function updatePlayerFields(){const count=playerCount();[0,1,2,3].forEach(i=>{document.getElementById("p"+i).parentElement.classList.toggle("hidden",i>=count)});}
+function generate(){saveNames();currentMap=shuffle(Object.keys(maps))[0];document.getElementById("map").textContent=currentMap;rerollColonies();chooseStarter();document.getElementById("result").classList.add("show");document.getElementById("result").scrollIntoView({behavior:"smooth",block:"start"});}
+document.getElementById("generate").addEventListener("click",generate);
+document.getElementById("newGame").addEventListener("click",generate);
+document.getElementById("rerollColonies").addEventListener("click",rerollColonies);
+document.getElementById("rerollStarter").addEventListener("click",chooseStarter);
+[0,1,2,3].forEach(i=>document.getElementById("p"+i).addEventListener("change",saveNames));
+document.getElementById("playerCount").addEventListener("change",()=>{updatePlayerFields();if(document.getElementById("result").classList.contains("show"))generate();});
+restoreNames();updatePlayerFields();
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js").catch(() => {});
+  });
+}
+</script>
+</body></html>
